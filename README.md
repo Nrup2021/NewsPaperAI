@@ -42,6 +42,18 @@ Generic RAG architectures frequently fail when applied to real-world newspapers 
 
 ---
 
+## Screenshots
+
+<img width="1884" height="1036" alt="Screenshot 2026-12-18 at 5 39 19 PM" src="https://github.com/user-attachments/assets/2ad84cf0-c3df-406e-a3a5-8abae6dcdb95" />
+<img width="1884" height="1036" alt="Screenshot 2026-12-18 at 5 39 41 PM" src="https://github.com/user-attachments/assets/8e3f201e-b7cc-4316-8b10-92375da2df4f" />
+<img width="1884" height="1036" alt="Screenshot 2026-12-18 at 5 39 57 PM" src="https://github.com/user-attachments/assets/71093498-d072-4e64-be34-a1fb45995f78" />
+<img width="1884" height="1036" alt="Screenshot 2026-12-18 at 5 40 15 PM" src="https://github.com/user-attachments/assets/6c32cbad-361e-4794-8180-8c75d83daec5" />
+<img width="1884" height="1036" alt="Screenshot 2026-12-18 at 5 40 26 PM" src="https://github.com/user-attachments/assets/0f7a98bd-0e6c-4a42-a04c-c65c997edc8d" />
+<img width="1884" height="1036" alt="Screenshot 2026-12-18 at 5 40 44 PM" src="https://github.com/user-attachments/assets/dc624de5-400a-4a11-8914-3b21b065567a" />
+<img width="1884" height="1036" alt="Screenshot 2026-12-18 at 5 40 59 PM" src="https://github.com/user-attachments/assets/4b6823ff-803e-44d6-97f4-9370cfd03a74" />
+<img width="1884" height="1036" alt="Screenshot 2026-12-18 at 5 41 51 PM" src="https://github.com/user-attachments/assets/14b4d068-5849-4855-abd8-2dcd3d01f5a9" />
+
+
 ## 🏗️ Architecture & How It Works
 
 ```mermaid
