@@ -42,7 +42,7 @@ Generic RAG architectures frequently fail when applied to real-world newspapers 
 
 ---
 
-## Screenshots
+## 📷 Screenshots
 
 <table>
   <tr>
@@ -79,6 +79,9 @@ Generic RAG architectures frequently fail when applied to real-world newspapers 
   </tr>
 </table>
 
+## 📄 Document to Verify
+
+[WisdenExtraAustraliavsIndia.pdf](https://github.com/user-attachments/files/36547655/WisdenExtraAustraliavsIndia.pdf)
 
 
 ## 🏗️ Architecture & How It Works
