@@ -44,9 +44,6 @@ Generic RAG architectures frequently fail when applied to real-world newspapers 
 
 ## Screenshots
 
-
-## Screenshots
-
 <table>
   <tr>
     <td width="50%" align="center">
