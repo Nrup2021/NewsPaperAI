@@ -1,0 +1,1 @@
+"""Newspaper AI application package."""
